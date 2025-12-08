@@ -12,5 +12,5 @@ emojeez.workspace = true
 gtk4.workspace = true
 glib.workspace = true
 gio.workspace = true
-gdk4 = "0.10.1"
+gdk4 = "0.10.3"
 
